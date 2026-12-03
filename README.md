@@ -16,6 +16,7 @@ A collection of LeetCode questions.
 | [0035-search-insert-position](https://github.com/Nigamkumari07/leetcode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Nigamkumari07/leetcode/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/Nigamkumari07/leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/Nigamkumari07/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Nigamkumari07/leetcode/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Nigamkumari07/leetcode/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/Nigamkumari07/leetcode/tree/master/0136-single-number) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions.
 | [0033-search-in-rotated-sorted-array](https://github.com/Nigamkumari07/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Nigamkumari07/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Nigamkumari07/leetcode/tree/master/0035-search-insert-position) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/Nigamkumari07/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Nigamkumari07/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Nigamkumari07/leetcode/tree/master/0162-find-peak-element) |
 | [0493-reverse-pairs](https://github.com/Nigamkumari07/leetcode/tree/master/0493-reverse-pairs) |
