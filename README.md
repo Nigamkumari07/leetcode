@@ -164,6 +164,7 @@ A collection of LeetCode questions.
 | [0007-reverse-integer](https://github.com/Nigamkumari07/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Nigamkumari07/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Nigamkumari07/leetcode/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/Nigamkumari07/leetcode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Nigamkumari07/leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Nigamkumari07/leetcode/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/Nigamkumari07/leetcode/tree/master/0509-fibonacci-number) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions.
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Nigamkumari07/leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/Nigamkumari07/leetcode/tree/master/0050-powx-n) |
 | [0509-fibonacci-number](https://github.com/Nigamkumari07/leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
